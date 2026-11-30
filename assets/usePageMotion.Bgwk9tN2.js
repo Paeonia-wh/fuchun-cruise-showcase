@@ -1,0 +1,1 @@
+import{r as e,o}from"./index-vG1Dgdjd.js";import{o as t,a as r}from"./_plugin-vue_export-helper.DIsmOheS.js";function s(){const s=e(!1);let a;const u=()=>{clearTimeout(a),s.value=!1};return t(()=>{u(),a=setTimeout(()=>{s.value=!0},20)}),r(u),o(u),s}export{s as u};
