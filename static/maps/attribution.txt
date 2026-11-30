@@ -1,0 +1,9 @@
+航线地形：Terrain Tiles / Mapzen
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+影像：含修改的 Copernicus Sentinel-2 影像 S2B_50RQU_20250502_0_L2A，2025-05-02。
+地表分类：ESA WorldCover 2021，CC BY 4.0。
+https://creativecommons.org/licenses/by/4.0/
+建筑轮廓：© OpenStreetMap contributors，ODbL。
+https://www.openstreetmap.org/copyright
+天空：Poly Haven，Kloofendal 48d Partly Cloudy Pure Sky，CC0。
+https://polyhaven.com/license
